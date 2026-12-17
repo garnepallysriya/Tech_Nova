@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH NOVA | Discover Your Style</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">TECH <span>NOVA</span></div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Women</a>
+            <a href="#">Men</a>
+            <a href="#">Kids</a>
+            <a href="#">Beauty</a>
+            <a href="#">Footwear</a>
+        </nav>
+        <div class="nav-actions">
+            <input type="text" placeholder="Search for products..." id="searchInput">
+            <button>♡</button>
+            <button>🛍</button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">THE NEW SEASON IS HERE</p>
+                <h1>Discover Your<br>Own Style.</h1>
+                <p>Explore the latest trends. Find what you love.</p>
+                <button class="shop-btn">SHOP NOW →</button>
+            </div>
+        </section>
+        <section class="categories">
+            <h2>Explore Categories</h2>
+            <p>Find something made for you.</p>
+            <div class="category-list">
+                <div class="category-card">Women</div>
+                <div class="category-card">Men</div>
+                <div class="category-card">Kids</div>
+                <div class="category-card">Beauty</div>
+                <div class="category-card">Footwear</div>
+                <div class="category-card">Accessories</div>
+            </div>
+        </section>
+        <section class="products">
+            <h2>Trending Now</h2>
+            <p>Popular picks, just for you.</p>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be added here -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h2>TECH NOVA</h2>
+        <p>Shop smarter. Choose better. Stay stylish.</p>
+        <p>© 2026 TECH NOVA. All rights reserved.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
